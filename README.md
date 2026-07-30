@@ -1,4 +1,16 @@
-## Hi there 👋
+## Hello there 👋
+
+I'm Maya, an aspiring data/ai scientist currently studying data science at Berkeley.
+
+I create ML/AI based projects based off things that I see in my day to day life. I find it much easier to be motivated if my project has some sort of real life purpose.
+
+My main tech stack includes:
+
+Feel free to check out my pinned projects! 
+ ⭐ My favourite one is:
+ 🌱 Currently working on:
+
+You can find me at my email mayahkg@berkeley.edu or message me on my instagram @mayalilyyan :)
 
 <!--
 **mayahkg/mayahkg** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
