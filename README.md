@@ -7,7 +7,7 @@ I create ML/AI based projects based off things that I see in my day to day life.
 My main tech stack includes: Python (Pytorch/Tensorflow)
 
 Feel free to check out my pinned projects! 
--  ⭐ My favourite one is: Energy Forecasting
+-  ⭐ My favourite one is: Energy Load Forecasting Model
 -  🌱 Currently working on: 
 
 You can find me at my email mayahkg@berkeley.edu or message me on my instagram @mayalilyyan :)
