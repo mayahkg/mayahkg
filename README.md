@@ -7,10 +7,10 @@ I create ML/AI based projects based off things that I see in my day to day life.
 My main tech stack includes: Python (Pytorch/Tensorflow)
 
 Feel free to check out my pinned projects! 
--  ⭐ My favourite one is:
--  🌱 Currently working on:
+-  ⭐ My favourite one is: Energy Forecasting
+-  🌱 Currently working on: 
 
-You can find me at my email mayahkg@berkeley.edu or message me on my instagram @mayalilyyan
+You can find me at my email mayahkg@berkeley.edu or message me on my instagram @mayalilyyan :)
 
 <!--
 **mayahkg/mayahkg** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
